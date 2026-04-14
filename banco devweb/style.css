@@ -1,0 +1,121 @@
+/*Configurações gerais do app */
+
+body{/* Define as configurações para toda a página */
+ font-family: Arial; /*Define a fonte do texto*/
+ background: #f0f2f5;/*Cor de fundo cinza claro*/
+ margin: 0;/*Remove as margens padrão do navegador*/
+}
+
+/* Cointainer estilo celular*/
+.container {
+    max-width: 400px; /* limita a largura */
+    margin: auto; /*centralizar */
+}
+
+/*Topo: Estiliza o cabeçalho azul no topo */
+.topo {
+background: #8b0000;
+color: white;
+padding: 20px; /* Espaçamento interno para não grudar nas bordas */
+/*Bordas arredondadas estilo app */
+border-bottom-left-radius: 20px;
+border-bottom-right-radius: 20px;
+}
+
+
+
+.saldo { background: #8b0000;
+    color:white;
+   
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+
+    /* Flebox*/
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+
+.acoes {
+   /* Flexbox */
+   display: flex;
+   gap: 10px; /* espaço entre Botões */
+   margin: 20px;
+}
+ button {
+    flex: 1;
+    padding: 15px;
+    color: #8b0000;
+    background: white;
+    border: none;
+    border-radius: 10px;
+
+    font-weight: bold;
+    cursor: pointer;
+ }
+
+
+button {
+    display: block; /*Faz o botão ocupar a linha toda*/
+    width: 100%; /*Garante que o botão utilize toda a largura disponivel*/
+    margin: 10px 0; /* Fica um espaço de 10 px entre os botões */
+    padding: 12px;/* Altura interna do botão */
+    background: #2563eb;/* Cor azul vibrante*/
+    color: white;
+    border: none;/* Remove a borda padrao do sistema*/
+    border-radius: 5px; /*Cantos levemente arredondados*/
+    cursor: pointer;/*Muda o mouse para a mãozinha ao passar por cima*/
+}
+
+ .transacoes {background:white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    }
+
+    .transacoes h3 {
+        margin-bottom: 10px;
+    }
+    .item {
+        background: #f0f2f5;
+        margin-bottom: 10px;
+        padding: 15px;
+        border-radius: 10px;
+
+        display: flex; /*flebox*/
+        justify-content: space-between;
+    }
+
+    .card {
+        background: #f0f2f5;
+        margin: 20px;
+        padding: 20px;
+        border-radius: 10px;
+    }
+.destaque {
+    background: #f0f2f5;
+    border: 1px solid #e5b8ff;
+}
+/*responsividade para celular */
+@media (max-whitd: 600px) {
+/*define que as regras serão aplicadas em ecrãs com largura maxima de 600px que é compativel para celulares*/
+
+.container{ /* seleciona o elemento .container*/
+    max-width: 100px; /* Ocupa toda a largura */ }
+
+ .acoes { flex-direction: column;} /* mudar a direção do flebox para coluna fazendo os botaoes ficarem um por baixo do outro */ 
+
+ .saldo{flex-direction: column;
+align-items: flex-start;
+gap: 8px;}
+
+.item {flex-direction: column;
+gap: 4px;}
+
+
+}
+   
+         
